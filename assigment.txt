@@ -1,0 +1,32 @@
+You are provided with a Student Performance Dataset. Your task is to develop a complete Machine Learning Pipeline to predict whether a student will Pass or Fail (Binary Classification problem). The target variable is binary (Pass = 1, Fail = 0).
+
+This assignment will evaluate your skills in Exploratory Data Analysis, Data Preprocessing, Feature Engineering, Column Transformations, and building an efficient ML pipeline.
+
+Duration: 2 Hours
+
+Tasks to be Performed:
+Exploratory Data Analysis (EDA)
+Analyze dataset structure, summary statistics, and data types
+Check and handle missing values and duplicate records
+Perform univariate and bivariate analysis with appropriate visualizations
+Analyze target class distribution (Pass vs Fail)
+Perform correlation analysis and identify important relationships
+Data Preprocessing & Feature Engineering
+Apply appropriate encoding techniques for categorical variables (One-Hot Encoding, Ordinal Encoding, etc.)
+Scale numerical features using StandardScaler / MinMaxScaler / RobustScaler
+Apply necessary feature transformations (Log Transformation, Power Transformer, etc.) to handle skewness
+Use ColumnTransformer to combine all preprocessing steps efficiently
+Data Splitting
+Split the dataset into training and testing sets (80-20 or 75-25 split)
+Machine Learning Pipeline
+Build a complete Pipeline using sklearn.pipeline.Pipeline and ColumnTransformer
+Train and compare at least 4 classification models (e.g., Logistic Regression, Random Forest, XGBoost, SVM, etc.)
+Model Evaluation
+Evaluate models using appropriate metrics: Accuracy, 
+
+
+Save the final model using joblib
+
+
+
+mojhe assigment ka ttle or discription desing kar k do or mojhe jsi me student k data he jis per unho ne sab karna he EDA feature scaling tranforation contection or bhi sab ml pipline ka se
